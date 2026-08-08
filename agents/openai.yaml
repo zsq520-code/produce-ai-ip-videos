@@ -1,0 +1,14 @@
+interface:
+  display_name: AI个人IP视频生产
+  short_description: 用参考驱动和低出镜工作流制作可持续更新的个人IP视频
+  default_prompt: Use $produce-ai-ip-videos to turn my script and raw materials into
+    a reference-driven low-face personal-IP video plan.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
